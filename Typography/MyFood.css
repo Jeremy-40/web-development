@@ -1,0 +1,51 @@
+body {
+    background-color: linen;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+h2 {
+    color: chocolate; margin-top: 25px;
+    text-decoration: underline;
+}
+
+abbr {
+    color: chocolate; margin-top: 25px;
+}
+
+blockquote {
+    border-left: 8px solid chocolate;
+    padding-left: 15px;
+    color: dimgray;
+    font-style: 15px;
+    text-align: left;
+    display: inline-block;
+}
+hr { border-color: chocolate; }
+mark { background-color: yellow;}
+
+.display-1 {
+    text-shadow: 3px 3px chocolate;
+    color: brown;
+}
+
+.display-2 {
+    text-shadow: 3px 3px chocolate;
+    color: darkorange;
+}
+
+.display-3 {
+    text-shadow: 3px 3px chocolate;
+    color: rgb(184, 83, 11);
+}
+
+.display-4 {
+    text-shadow: 3px 3px chocolate;
+    color: darkred;
+}
+
+small {
+    color: black;
+    text-shadow: 2px 2px grey;
+    text-decoration: underline;
+}
