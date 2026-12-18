@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="multiply(4)">Click this.</button>
+    <p id="ans"></p>
+
+    <script>
+        function multiply(a, b)
+        {
+            if (b === undefined)
+        {
+            alert ("b is undefined. b will turn into 5.")
+            b=5;
+        }
+        let result = a * b;
+        document.getElementById("ans").innerHTML = result;
+        }
+        
+    </script>
+</body>
+</html>
